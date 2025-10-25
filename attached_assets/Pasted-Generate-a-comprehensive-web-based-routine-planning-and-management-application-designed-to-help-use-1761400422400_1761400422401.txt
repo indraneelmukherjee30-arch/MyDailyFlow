@@ -1,0 +1,30 @@
+Generate a comprehensive, web-based routine planning and management application designed to help users structure their daily schedules from start to finish. The app, tentatively named "MyDailyFlow," must offer seamless customization for both tasks and medication management, and include a robust alarm system. The design must be modern, user-friendly, and responsive, utilizing CSS/Sass or other competitive frontend styling languages.
+
+Key Application Features & Requirements:
+Routine Creation & Scheduling: The app must allow users to build a detailed, hour-by-hour daily routine. Required fields include Start Time, End Time, and Routine Item Type (Task or Medicine).
+
+Task Management: There must be a section dedicated to logging and scheduling non-medical activities. Specific required fields are: Task Name, Estimated Duration, and Priority Level (High, Medium, Low).
+
+Medication Management: A distinct section is required for logging and scheduling medicine intake. Specific required fields are: Medicine Name, Dosage, Frequency/Interval, and Specific Instructions (e.g., "with food," "before sleep").
+
+Context/Motivation Field: A required text field, labeled "Why" Field, must be included for every routine item. This field should prompt for a brief explanation of the task or medicine (e.g., "Prep for big meeting," "Doctor's prescription for blood pressure").
+
+Daily/Recurring Routine Flexibility: The app needs features to manage routines across multiple days:
+
+"Apply to All Days" Button: Allows the user to quickly use the current day's routine as the default template for all other days.
+
+Individual Day Customization: The user must be able to edit or completely overhaul the routine for any specific day of the week.
+
+Integrated Alarm System: The app must function as a reliable alarm for scheduled items. This requires Audio Permissions to be able to trigger an audible alert at the scheduled time of a routine item. The system must include standard Dismiss/Snooze Options.
+
+Web-Based Design & Styling: The application must be accessible and fully functional via a web browser.
+
+Responsive Design is mandatory, optimizing the layout for desktop, tablet, and mobile views.
+
+The Modern UI/UX must be achieved using high-quality design implemented with CSS (preferably Sass/Tailwind) or comparable styling frameworks.
+
+Target Audience:
+The primary audience includes individuals seeking better organization, patients managing complex medical schedules, and professionals needing structured time management.
+
+Output Goal:
+Generate the complete architecture, wireframes, frontend design (CSS/UI elements), and core functionality logic (pseudo-code or relevant framework structure) for this web application.
